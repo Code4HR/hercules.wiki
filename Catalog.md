@@ -51,7 +51,7 @@ Source: [Great Schools API](https://www.greatschools.org/api/registration.page)
 Returns for the given City ....
 
 ### List of Cities
-* `/crime/Hampton`
+* [`/crime/Hampton`](http://hercules.code4hr.org/crime/Hampton)
 
 Not implemented:
 * `/crime/Chesapeake`
