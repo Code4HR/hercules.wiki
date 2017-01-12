@@ -1,7 +1,7 @@
 # Catalog
 Because HRQLS is an API of APIs it is useful to have a catalog of endpoints, their definitions, and, if applicable, sources and methods of transformation, i.e., where HRQLS gets data and what HRQLS does to data it gets from third parties.
 
-The location of HRQLS is:
+Endpoints are relative to:
 
 [http://hercules.code4hr.org](http://hercules.code4hr.org)
 
