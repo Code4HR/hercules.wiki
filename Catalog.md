@@ -9,7 +9,35 @@ HRQLS is organized into three top level categories: Schools, Safety, and Health,
 ## Schools
 * `/schools`
 
-Returns ...
+Returns an array of (Great Schools rankings for all Hampton Roads cities in Great Schools' database?)
+
+### Example
+{
+
+            "gsId": "800",
+            "name": "Hampton High School",
+            "type": "public",
+            "gradeRange": "9-12",
+            "enrollment": "1508",
+            "gsRating": "2",
+            "parentRating": "3",
+            "city": "Hampton",
+            "state": "VA",
+            "districtId": "85",
+            "district": "Hampton City Public Schools",
+            "districtNCESId": "5101800",
+            "address": "1491 W Queen St, \nHampton, VA  23669",
+            "phone": "(757) 825-4430",
+            "fax": [],
+            "website": "http:\/\/hhs.hampton.k12.va.us\/home",
+            "ncesId": "510180000742",
+            "lat": "37.022846",
+            "lon": "-76.38299",
+            "overviewLink": "http:\/\/www.greatschools.org\/virginia\/hampton\/800-Hampton-High-School\/?s_cid=gsapi",
+            "ratingsLink": "http:\/\/www.greatschools.org\/school\/rating.page?state=VA&id=800&s_cid=gsapi",
+            "reviewsLink": "http:\/\/www.greatschools.org\/school\/parentReviews.page?state=VA&id=800&s_cid=gsapi",
+            "schoolStatsLink": "http:\/\/www.greatschools.org\/modperl\/achievement\/VA\/800"
+        }
 
 Source: [Great Schools API](https://www.greatschools.org/api/registration.page)
 
