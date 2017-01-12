@@ -1,13 +1,17 @@
 # Catalog
 Because HRQLS is an API of APIs it is useful to have a catalog of endpoints, their definitions, and, if applicable, sources and methods of transformation, i.e., where HRQLS gets data and what HRQLS does to data it gets from third parties.
 
+The location of HRQLS is:
+
+[http://hercules.code4hr.org](http://hercules.code4hr.org)
+
 HRQLS is organized into three top level categories: Schools, Safety, and Health, corresponding the top level URLS:
 * `/schools`
 * `/crime`
 * `/?`
 
 ## Schools
-* `/schools`
+* [`/schools`](http://hercules.code4hr.org/schools)
 
 Returns an array of (Great Schools rankings for all Hampton Roads cities in Great Schools' database?)
 
