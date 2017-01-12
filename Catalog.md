@@ -7,7 +7,7 @@ Endpoints are relative to:
 
 HRQLS is organized into three top level categories: Schools, Safety, and Health, corresponding the top level URLS:
 * [`/schools`](https://github.com/Code4HR/hercules/wiki/Catalog#schools)
-* `/crime`
+* [`/crime`](https://github.com/Code4HR/hercules/wiki/Catalog#safety)
 * `/?`
 
 ## Schools
